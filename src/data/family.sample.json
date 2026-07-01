@@ -333,7 +333,7 @@
         { "year": 2010, "place": "Providence, Rhode Island" },
         { "year": 2015, "place": "Brooklyn, New York" }
       ],
-      "relations": { "parents": ["p7", "p11"], "spouses": ["p40"], "children": ["p50"] },
+      "relations": { "parents": ["p7", "p11"], "spouses": ["p40"], "children": ["p50", "p52"] },
       "stories": [
         {
           "id": "s-p10-1",
@@ -361,7 +361,7 @@
         { "year": 1986, "place": "Lagos, Nigeria" },
         { "year": 2013, "place": "Brooklyn, New York" }
       ],
-      "relations": { "parents": [], "spouses": ["p10"], "children": ["p50"] },
+      "relations": { "parents": [], "spouses": ["p10"], "children": ["p50", "p52"] },
       "stories": []
     },
     {
@@ -446,6 +446,15 @@
       "photos": [],
       "locations": [{ "year": 2019, "place": "Madison, Wisconsin" }],
       "relations": { "parents": ["p16", "p41"], "spouses": [], "children": [] },
+      "stories": []
+    },
+    {
+      "id": "p52",
+      "name": { "given": "Noah", "family": "Adeyemi-Stern" },
+      "born": { "year": 2020, "place": "Brooklyn, New York, USA" },
+      "photos": [],
+      "locations": [{ "year": 2020, "place": "Brooklyn, New York" }],
+      "relations": { "parents": ["p10", "p40"], "spouses": [], "children": [] },
       "stories": []
     }
   ]

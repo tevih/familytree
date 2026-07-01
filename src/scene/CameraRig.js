@@ -44,6 +44,37 @@ export class CameraRig {
     this.controls.enabled = false;
   }
 
+  // Frame a whole set of world-space points (the aligned tree). Computes the
+  // bounding box and tweens camera + target so everything fits on screen.
+  fitToPositions(points, pad = CONFIG.nodeScale) {
+    if (!points || !points.length) return;
+    const box = new THREE.Box3();
+    for (const p of points) box.expandByPoint(p);
+    const center = box.getCenter(new THREE.Vector3());
+    const size = box.getSize(new THREE.Vector3());
+
+    const fov = (this.camera.fov * Math.PI) / 180;
+    const halfV = Math.tan(fov / 2);
+    const halfH = halfV * this.camera.aspect;
+    const distV = (size.y / 2 + pad) / halfV;
+    const distW = (size.x / 2 + pad) / halfH;
+    const margin = 1.18;
+    const dist = Math.min(
+      this.controls.maxDistance,
+      Math.max(60, Math.max(distV, distW) * margin)
+    );
+
+    this._flight = {
+      camFrom: this.camera.position.clone(),
+      camTo: center.clone().add(new THREE.Vector3(0, 0, dist)),
+      tgtFrom: this.controls.target.clone(),
+      tgtTo: center,
+      start: performance.now(),
+      dur: CONFIG.flyDuration,
+    };
+    this.controls.enabled = false;
+  }
+
   update(dt) {
     if (this._flight) {
       const f = this._flight;

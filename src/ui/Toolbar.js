@@ -36,11 +36,11 @@ export class Toolbar {
     this.root = el('div', { class: 'toolbar' }, [
       el('div', { class: 'brand' }, [
         el('span', { class: 'star' }, '✦'),
-        'Kinsong',
-        el('small', {}, 'your family, written in the stars'),
+        'MyHeritage',
       ]),
       el('div', { class: 'spacer' }),
       el('div', { class: 'search' }, [this.searchInput, this.results]),
+      el('button', { class: 'btn', onclick: () => bus.emit('view:align'), title: 'See the whole family tree in one organized view' }, '⤢ Whole tree'),
       el('button', { class: 'btn', onclick: () => bus.emit('view:reset') }, '⟲ Reset'),
       el('button', { class: 'btn', onclick: () => persistence.exportFile(model) }, '↧ Export'),
       el('button', { class: 'btn', onclick: () => fileInput.click() }, '↥ Import'),

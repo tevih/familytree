@@ -1,4 +1,4 @@
-// Kinsong smoke test — drives the experience headlessly with Playwright and
+// MyHeritage smoke test — drives the experience headlessly with Playwright and
 // screenshots the key flows. Run against a static server on $BASE_URL.
 //
 //   cd family-tree && python3 -m http.server 8080 &
@@ -77,7 +77,7 @@ try {
   await page.reload({ waitUntil: 'load' });
   await page.waitForFunction('window.__ftReady === true', { timeout: 15000 });
   const persisted = await page.evaluate(() => {
-    const raw = localStorage.getItem('kinsong.tree.v1');
+    const raw = localStorage.getItem('myheritage.tree.v1');
     if (!raw) return false;
     const data = JSON.parse(raw);
     const p1 = data.people.find((p) => p.id === 'p1');

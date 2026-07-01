@@ -7,7 +7,7 @@
 // src/constants/api.js). The on-disk shape here is already a flat person list,
 // so it maps directly onto a Jekyll `_data` file with the repo's YAML/JSON
 // helpers (src/utils/helpers.js: toYAML / toJSON).
-const KEY = 'kinsong.tree.v1';
+const KEY = 'myheritage.tree.v1';
 
 export const persistence = {
   load() {
@@ -15,7 +15,7 @@ export const persistence = {
       const raw = localStorage.getItem(KEY);
       return raw ? JSON.parse(raw) : null;
     } catch (e) {
-      console.warn('Kinsong: failed to read saved tree', e);
+      console.warn('MyHeritage: failed to read saved tree', e);
       return null;
     }
   },
@@ -25,7 +25,7 @@ export const persistence = {
       localStorage.setItem(KEY, JSON.stringify(model.toJSON()));
       return true;
     } catch (e) {
-      console.warn('Kinsong: failed to save tree', e);
+      console.warn('MyHeritage: failed to save tree', e);
       return false;
     }
   },
@@ -41,7 +41,7 @@ export const persistence = {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'kinsong-family-tree.json';
+    a.download = 'myheritage-family-tree.json';
     document.body.appendChild(a);
     a.click();
     a.remove();

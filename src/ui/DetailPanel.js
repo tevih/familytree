@@ -111,7 +111,7 @@ export class DetailPanel {
 
     const children = [
       el('button', { class: 'btn ghost close', onclick: () => this.bus.emit('panel:close') }, '✕'),
-      el('div', { class: 'p-kicker' }, 'Constellation member'),
+      el('div', { class: 'p-kicker' }, 'Family member'),
       el('h1', {}, this.model.displayName(p)),
       maiden,
       el('div', { class: 'p-life' }, this.model.lifespan(p) || '—'),

@@ -1,13 +1,11 @@
-# Kinsong — an interactive family-tree space explorer
+# MyHeritage — an interactive family-tree space explorer
 
-> Your family, written in the stars.
-
-Kinsong is a self-contained, browser-based experience for wandering through a
-family tree as if it were a constellation. Faces float as glowing "leaves" in
-deep space; click one to fly to it, watch their relations bloom into view along
-threads of light, read their story, and see what was happening in the world when
-they were alive. Keep exploring and the tree keeps unfolding — more branches,
-more people, more stories.
+MyHeritage is a self-contained, browser-based experience for wandering through a
+family tree in deep space. Faces float as photographic "leaves"; click one to
+fly to it, watch their relations bloom into view along threads of light, read
+their story, and see what was happening in the world when they were alive. Keep
+exploring and the tree keeps unfolding — more branches, more people, more
+stories. Or hit **Whole tree** to align every relative into one organized view.
 
 This is an **experience prototype**. It runs with **no build step** using vanilla
 [Three.js](https://threejs.org) loaded as ES modules, and it lives entirely apart

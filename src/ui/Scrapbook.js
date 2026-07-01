@@ -106,7 +106,7 @@ export function buildScrapbookHTML(model, personId) {
   </style></head>
   <body><div class="sb-wrap">
     <div class="sb-cover">
-      <div class="sb-kicker">A Kinsong Scrapbook</div>
+      <div class="sb-kicker">A MyHeritage Scrapbook</div>
       <img src="${portraitFor(model, person)}" alt="" />
       <div class="sb-title">${esc(model.displayName(person))}</div>
       <div class="sb-sub">${esc(model.lifespan(person))}${person.born && person.born.place ? ' · ' + esc(person.born.place) : ''}</div>

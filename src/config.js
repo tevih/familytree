@@ -1,4 +1,4 @@
-// Global palette + tunables for the Kinsong family-tree explorer.
+// Global palette + tunables for the MyHeritage family-tree explorer.
 // Palette echoes jekyll-admin's accents (#ffcc00 / #ff9900) over deep space.
 
 export const COLORS = {
@@ -35,6 +35,10 @@ export const CONFIG = {
   shellRadius: 34, // radius of the first generation shell
   shellStep: 30, // added radius per generation
   zJitter: 8, // depth jitter for organic feel
+
+  // "Align" (whole-tree) layout — flat generational rows
+  alignColStep: 20, // horizontal spacing between people in a row
+  alignRowStep: 30, // vertical spacing between generations
 
   // nodes (photographs)
   nodeScale: 11, // print width in world units

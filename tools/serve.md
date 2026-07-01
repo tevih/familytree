@@ -1,6 +1,6 @@
-# Serving Kinsong locally
+# Serving MyHeritage locally
 
-Kinsong uses native ES modules + an importmap, which browsers only allow over an
+MyHeritage uses native ES modules + an importmap, which browsers only allow over an
 HTTP origin. Opening `index.html` directly from `file://` will fail — always
 serve the folder.
 

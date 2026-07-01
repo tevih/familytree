@@ -1,5 +1,5 @@
-// Kinsong — bootstrap. Wires the scene, graph systems, camera, and HTML overlay
-// into a single loop, and exposes a small debug API for deterministic testing.
+// MyHeritage — bootstrap. Wires the scene, graph systems, camera, and HTML
+// overlay into a single loop, and exposes a small debug API for testing.
 import * as THREE from 'three';
 import { Stage } from './scene/Stage.js';
 import { Starfield } from './scene/Starfield.js';
@@ -68,6 +68,20 @@ class App {
     this.stage.camera.position.set(0, 10, 96);
   }
 
+  // Whole-tree view: materialize everyone in one organized, aligned layout and
+  // fit the camera so the entire family is visible at once.
+  _alignAll() {
+    this.overlay.detail.close();
+    this.nodes.group.clear();
+    this.nodes.nodes.clear();
+    const ids = this.layout.layoutAll();
+    this.nodes.materialize(ids);
+    this.edges.rebuild(this.layout.activeEdges());
+    this.selectedId = this.layout.rootId;
+    this.nodes.setSelected(this.selectedId);
+    this.rig.fitToPositions([...this.layout.positions.values()]);
+  }
+
   _select(id) {
     if (!this.model.has(id)) return;
     this.selectedId = id;
@@ -101,8 +115,9 @@ class App {
       this.overlay.detail.close();
       this._resetToRoot();
     });
+    this.bus.on('view:align', () => this._alignAll());
     this.bus.on('model:import', (data) => {
-      if (!data || !data.people) return alert('That file is not a Kinsong tree.');
+      if (!data || !data.people) return alert('That file is not a MyHeritage tree.');
       this.model.load(data);
       persistence.save(this.model);
       this.overlay.detail.close();
@@ -143,6 +158,7 @@ class App {
       selectPerson: (id) => this.bus.emit('node:select', id),
       focusPerson: (id) => this.bus.emit('node:select', id),
       reset: () => this.bus.emit('view:reset'),
+      align: () => this.bus.emit('view:align'),
       state: () => ({
         selected: this.selectedId,
         activeCount: this.layout.active.size,
@@ -157,7 +173,7 @@ class App {
 
 const app = new App();
 app.boot().catch((err) => {
-  console.error('Kinsong failed to start:', err);
+  console.error('MyHeritage failed to start:', err);
   const boot = document.getElementById('boot');
   if (boot) boot.querySelector('.boot-sub').textContent = 'Something went wrong — see console.';
 });
