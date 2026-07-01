@@ -44,17 +44,16 @@ try {
   console.log('  initial state:', JSON.stringify(initial));
   if (initial.peopleCount < 35) fail(`expected full sample tree, got ${initial.peopleCount} people`);
   else ok(`loaded ${initial.peopleCount} people`);
-  if (initial.nodeCount < 2) fail('root + relatives should be materialized');
-  else ok(`${initial.nodeCount} nodes, ${initial.edgeCount} edges on screen`);
+  // The default view aligns the whole tree — every person is materialized.
+  if (initial.nodeCount < initial.peopleCount) fail(`whole-tree view should show all people, got ${initial.nodeCount}/${initial.peopleCount}`);
+  else ok(`whole tree: ${initial.nodeCount} nodes, ${initial.edgeCount} edges on screen`);
 
   await page.screenshot({ path: `${OUT}/shot-01-initial.png` });
 
-  // Travel to a grandparent by id → lazy expansion should grow the graph.
+  // Travel to a person by id → camera flies and selection updates (all shown).
   await page.evaluate('window.__ft.focusPerson("p1")');
-  await page.waitForTimeout(1700); // fly-to + expand
+  await page.waitForTimeout(1700); // fly-to
   const afterA = await page.evaluate('window.__ft.state()');
-  if (afterA.nodeCount <= initial.nodeCount) fail('expansion did not add nodes');
-  else ok(`expansion grew scene ${initial.nodeCount} → ${afterA.nodeCount} nodes`);
   if (afterA.selected !== 'p1') fail('selection did not update to p1');
   else ok('selected p1 (Abraham Stern)');
 

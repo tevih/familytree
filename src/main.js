@@ -50,26 +50,12 @@ class App {
       data = await res.json();
     }
     this.model.load(data);
-    this._resetToRoot();
-  }
-
-  _resetToRoot() {
-    // Clear scene graph systems and rebuild from the root.
-    this.nodes.group.clear();
-    this.nodes.nodes.clear();
-    this.layout.reset();
-    const rootId = this.layout.placeRoot();
-    const added = this.layout.expand(rootId);
-    this.nodes.materialize([rootId, ...added]);
-    this.edges.rebuild(this.layout.activeEdges());
-    this.selectedId = rootId;
-    this.nodes.setSelected(rootId);
-    this.rig.controls.target.set(0, 0, 0);
-    this.stage.camera.position.set(0, 10, 96);
+    this._alignAll();
   }
 
   // Whole-tree view: materialize everyone in one organized, aligned layout and
-  // fit the camera so the entire family is visible at once.
+  // fit the camera so the entire family is visible at once. This is the default
+  // view and what Reset returns to.
   _alignAll() {
     this.overlay.detail.close();
     this.nodes.group.clear();
@@ -111,17 +97,13 @@ class App {
       else this.overlay.tooltip.hide();
     });
     this.bus.on('panel:close', () => this.overlay.detail.close());
-    this.bus.on('view:reset', () => {
-      this.overlay.detail.close();
-      this._resetToRoot();
-    });
+    this.bus.on('view:reset', () => this._alignAll());
     this.bus.on('view:align', () => this._alignAll());
     this.bus.on('model:import', (data) => {
       if (!data || !data.people) return alert('That file is not a MyHeritage tree.');
       this.model.load(data);
       persistence.save(this.model);
-      this.overlay.detail.close();
-      this._resetToRoot();
+      this._alignAll();
     });
     // Autosave on any edit.
     this.model.on('model:dirty', () => persistence.save(this.model));

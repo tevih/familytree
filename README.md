@@ -1,11 +1,10 @@
 # MyHeritage — an interactive family-tree space explorer
 
 MyHeritage is a self-contained, browser-based experience for wandering through a
-family tree in deep space. Faces float as photographic "leaves"; click one to
-fly to it, watch their relations bloom into view along threads of light, read
-their story, and see what was happening in the world when they were alive. Keep
-exploring and the tree keeps unfolding — more branches, more people, more
-stories. Or hit **Whole tree** to align every relative into one organized view.
+family tree in deep space. The whole family opens as one organized, connected
+view — generations stacked in rows, everyone joined by threads of light. Click a
+face to fly to it, read their story, and see what was happening in the world when
+they were alive; hit **Reset** any time to re-frame the entire tree.
 
 This is an **experience prototype**. It runs with **no build step** using vanilla
 [Three.js](https://threejs.org) loaded as ES modules, and it lives entirely apart
@@ -19,9 +18,9 @@ from the surrounding `jekyll-admin` React app (it does not touch that build).
   paper, keyline, name in the border) at a slight scattered tilt. Real scans
   load lazily when present; otherwise a restrained sepia stand‑in is drawn.
   See `photos/` to drop in real images.
-- **Fly‑to + lazy expansion** — selecting a person tweens the camera to them and
-  materializes their parents, spouses, and children, connected by thin, quiet
-  threads (no neon).
+- **Whole-tree view + fly‑to** — every relative is laid out at once in organized
+  generational rows connected by thin, quiet threads (no neon); selecting a
+  person tweens the camera to them, and **Reset** re-frames the full tree.
 - **Detail dossier** — bio, portrait gallery, clickable relations, a woven
   "life & its times" timeline (personal events + curated world history), and
   stories.
