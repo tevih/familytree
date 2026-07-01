@@ -7,7 +7,7 @@
 // src/constants/api.js). The on-disk shape here is already a flat person list,
 // so it maps directly onto a Jekyll `_data` file with the repo's YAML/JSON
 // helpers (src/utils/helpers.js: toYAML / toJSON).
-const KEY = 'myheritage.tree.v1';
+const KEY = 'myheritage.tree.v2';
 
 export const persistence = {
   load() {

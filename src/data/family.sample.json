@@ -33,7 +33,7 @@
       "name": { "given": "Wolf", "family": "Lieb" },
       "born": { "year": 1864, "place": "Warsaw, Poland" },
       "died": { "year": 1929, "place": "Warsaw, Poland" },
-      "photos": [],
+      "photos": [{ "url": "photos/wolf-lieb.jpg", "caption": "Wolf Lieb", "year": 1890, "bw": true }],
       "locations": [{ "year": 1864, "place": "Warsaw, Poland" }],
       "relations": { "parents": [], "spouses": ["a4"], "children": ["p2"] },
       "stories": []
@@ -43,7 +43,7 @@
       "name": { "given": "Fanny", "family": "Lieb", "maiden": "Stein" },
       "born": { "year": 1868, "place": "Warsaw, Poland" },
       "died": { "year": 1941, "place": "Warsaw, Poland" },
-      "photos": [],
+      "photos": [{ "url": "photos/fanny-lieb.jpg", "caption": "Fanny Lieb", "year": 1895, "bw": true }],
       "locations": [{ "year": 1868, "place": "Warsaw, Poland" }],
       "relations": { "parents": [], "spouses": ["a3"], "children": ["p2"] },
       "stories": []
@@ -54,6 +54,7 @@
       "born": { "year": 1899, "place": "Vilna, Lithuania" },
       "died": { "year": 1974, "place": "Brooklyn, New York, USA" },
       "photos": [
+        { "url": "photos/abraham-band.jpg", "caption": "Abraham (front) with the town band", "year": 1912, "bw": true },
         { "caption": "Arrival at Ellis Island", "year": 1921, "bw": true },
         { "caption": "Outside the bakery on Rivington St.", "year": 1935, "bw": true }
       ],
@@ -91,7 +92,7 @@
       "name": { "given": "Morris", "family": "Adler" },
       "born": { "year": 1900, "place": "Odessa, Ukraine" },
       "died": { "year": 1970, "place": "Philadelphia, Pennsylvania, USA" },
-      "photos": [],
+      "photos": [{ "url": "photos/morris-portrait.jpg", "caption": "Morris in good humor", "year": 1922, "bw": true }],
       "locations": [{ "year": 1900, "place": "Odessa, Ukraine" }],
       "relations": { "parents": [], "spouses": ["p1b"], "children": ["p1d"] },
       "stories": []
@@ -190,7 +191,7 @@
       "name": { "given": "Miriam", "family": "Cohen", "maiden": "Stern" },
       "born": { "year": 1931, "place": "Brooklyn, New York, USA" },
       "died": { "year": 2018, "place": "Chicago, Illinois, USA" },
-      "photos": [],
+      "photos": [{ "url": "photos/miriam-1955.jpg", "caption": "Miriam", "year": 1955, "bw": true }],
       "locations": [
         { "year": 1931, "place": "Brooklyn, New York" },
         { "year": 1955, "place": "Chicago, Illinois" }
@@ -203,7 +204,7 @@
       "name": { "given": "Nathan", "family": "Cohen" },
       "born": { "year": 1927, "place": "Chicago, Illinois, USA" },
       "died": { "year": 2009, "place": "Chicago, Illinois, USA" },
-      "photos": [],
+      "photos": [{ "url": "photos/nathan-camera.jpg", "caption": "Nathan with his first camera", "year": 1936, "bw": true }],
       "locations": [{ "year": 1927, "place": "Chicago, Illinois" }],
       "relations": { "parents": [], "spouses": ["p4"], "children": ["p9"] },
       "stories": []
@@ -213,7 +214,7 @@
       "name": { "given": "Ruthann", "family": "Delgado", "maiden": "Adler" },
       "born": { "year": 1930, "place": "Philadelphia, Pennsylvania, USA" },
       "died": { "year": 2015, "place": "Denver, Colorado, USA" },
-      "photos": [],
+      "photos": [{ "url": "photos/ruthann-child.jpg", "caption": "Ruthann as a girl", "year": 1938, "bw": true }],
       "locations": [{ "year": 1930, "place": "Philadelphia, Pennsylvania" }],
       "relations": { "parents": ["p1b", "p1c"], "spouses": ["p1e"], "children": ["p30"] },
       "stories": []
@@ -223,7 +224,7 @@
       "name": { "given": "Frank", "family": "Delgado" },
       "born": { "year": 1928, "place": "Denver, Colorado, USA" },
       "died": { "year": 2008, "place": "Denver, Colorado, USA" },
-      "photos": [],
+      "photos": [{ "url": "photos/frank-school.jpg", "caption": "Frank on the way to school", "year": 1938, "bw": true }],
       "locations": [{ "year": 1928, "place": "Denver, Colorado" }],
       "relations": { "parents": [], "spouses": ["p1d"], "children": ["p30"] },
       "stories": []
@@ -276,7 +277,7 @@
       "id": "p13",
       "name": { "given": "Carlos", "family": "Ríos" },
       "born": { "year": 1956, "place": "San Juan, Puerto Rico" },
-      "photos": [],
+      "photos": [{ "url": "photos/carlos-baby.jpg", "caption": "Carlos, a year old", "year": 1957, "bw": true }],
       "locations": [
         { "year": 1956, "place": "San Juan, Puerto Rico" },
         { "year": 1984, "place": "Miami, Florida" }

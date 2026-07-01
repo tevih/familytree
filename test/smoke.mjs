@@ -77,7 +77,7 @@ try {
   await page.reload({ waitUntil: 'load' });
   await page.waitForFunction('window.__ftReady === true', { timeout: 15000 });
   const persisted = await page.evaluate(() => {
-    const raw = localStorage.getItem('myheritage.tree.v1');
+    const raw = localStorage.getItem('myheritage.tree.v2');
     if (!raw) return false;
     const data = JSON.parse(raw);
     const p1 = data.people.find((p) => p.id === 'p1');
