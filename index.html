@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kinsong · A Family-Tree Space Explorer</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ctext y='13' font-size='13'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./src/styles/overlay.css" />
+
+    <!--
+      Three.js is vendored locally (family-tree/vendor/three) for offline
+      robustness. The importmap maps both the bare `three` specifier and the
+      `three/addons/` prefix so the example addons resolve unchanged.
+
+      CDN fallback (needs network) — swap the imports below for:
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three/three.module.js",
+          "three/addons/": "./vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+
+    <!-- HTML overlay layered over the WebGL canvas. -->
+    <div id="overlay">
+      <div id="boot" class="boot">
+        <div class="boot-mark">✦</div>
+        <div class="boot-title">Kinsong</div>
+        <div class="boot-sub">charting the constellation of your family…</div>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

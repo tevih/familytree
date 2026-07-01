@@ -1,0 +1,452 @@
+{
+  "rootId": "p10",
+  "people": [
+    {
+      "id": "a1",
+      "name": { "given": "Isaac", "family": "Stern" },
+      "born": { "year": 1866, "place": "Vilna, Lithuania" },
+      "died": { "year": 1931, "place": "Vilna, Lithuania" },
+      "photos": [{ "url": "photos/isaac-and-abraham.jpg", "caption": "Isaac & young Abraham", "year": 1906, "bw": true }],
+      "locations": [{ "year": 1866, "place": "Vilna, Lithuania" }],
+      "relations": { "parents": [], "spouses": ["a2"], "children": ["p1", "p1b"] },
+      "stories": [
+        {
+          "id": "s-a1-1",
+          "title": "The watchmaker of Vilna",
+          "body": "Isaac mended clocks by candlelight and never left the old country. The one photograph we have shows him with his hand on his son's shoulder, both of them squinting at a camera neither trusted.",
+          "author": "family lore"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": { "given": "Hannah", "family": "Stern", "maiden": "Adler" },
+      "born": { "year": 1869, "place": "Vilna, Lithuania" },
+      "died": { "year": 1944, "place": "Vilna, Lithuania" },
+      "photos": [{ "url": "photos/hannah-chaise.jpg", "caption": "Hannah", "year": 1898, "bw": true }],
+      "locations": [{ "year": 1869, "place": "Vilna, Lithuania" }],
+      "relations": { "parents": [], "spouses": ["a1"], "children": ["p1", "p1b"] },
+      "stories": []
+    },
+    {
+      "id": "a3",
+      "name": { "given": "Wolf", "family": "Lieb" },
+      "born": { "year": 1864, "place": "Warsaw, Poland" },
+      "died": { "year": 1929, "place": "Warsaw, Poland" },
+      "photos": [],
+      "locations": [{ "year": 1864, "place": "Warsaw, Poland" }],
+      "relations": { "parents": [], "spouses": ["a4"], "children": ["p2"] },
+      "stories": []
+    },
+    {
+      "id": "a4",
+      "name": { "given": "Fanny", "family": "Lieb", "maiden": "Stein" },
+      "born": { "year": 1868, "place": "Warsaw, Poland" },
+      "died": { "year": 1941, "place": "Warsaw, Poland" },
+      "photos": [],
+      "locations": [{ "year": 1868, "place": "Warsaw, Poland" }],
+      "relations": { "parents": [], "spouses": ["a3"], "children": ["p2"] },
+      "stories": []
+    },
+    {
+      "id": "p1",
+      "name": { "given": "Abraham", "family": "Stern" },
+      "born": { "year": 1899, "place": "Vilna, Lithuania" },
+      "died": { "year": 1974, "place": "Brooklyn, New York, USA" },
+      "photos": [
+        { "caption": "Arrival at Ellis Island", "year": 1921, "bw": true },
+        { "caption": "Outside the bakery on Rivington St.", "year": 1935, "bw": true }
+      ],
+      "locations": [
+        { "year": 1899, "place": "Vilna, Lithuania" },
+        { "year": 1921, "place": "Ellis Island, New York" },
+        { "year": 1924, "place": "Lower East Side, Manhattan" },
+        { "year": 1938, "place": "Brooklyn, New York" }
+      ],
+      "relations": { "parents": ["a1", "a2"], "spouses": ["p2"], "children": ["p3", "p4"] },
+      "stories": [
+        {
+          "id": "s-p1-1",
+          "title": "Eight dollars and a loaf of bread",
+          "body": "Abraham crossed in steerage with eight dollars sewn into his coat and his mother's bread recipe in his head. Within a decade the recipe had become a bakery, and the bakery had become a corner of Brooklyn that smelled of rye every morning before dawn.",
+          "author": "family lore"
+        }
+      ]
+    },
+    {
+      "id": "p1b",
+      "name": { "given": "Bella", "family": "Adler", "maiden": "Stern" },
+      "born": { "year": 1902, "place": "Vilna, Lithuania" },
+      "died": { "year": 1989, "place": "Philadelphia, Pennsylvania, USA" },
+      "photos": [],
+      "locations": [
+        { "year": 1902, "place": "Vilna, Lithuania" },
+        { "year": 1923, "place": "Philadelphia, Pennsylvania" }
+      ],
+      "relations": { "parents": ["a1", "a2"], "spouses": ["p1c"], "children": ["p1d"] },
+      "stories": []
+    },
+    {
+      "id": "p1c",
+      "name": { "given": "Morris", "family": "Adler" },
+      "born": { "year": 1900, "place": "Odessa, Ukraine" },
+      "died": { "year": 1970, "place": "Philadelphia, Pennsylvania, USA" },
+      "photos": [],
+      "locations": [{ "year": 1900, "place": "Odessa, Ukraine" }],
+      "relations": { "parents": [], "spouses": ["p1b"], "children": ["p1d"] },
+      "stories": []
+    },
+    {
+      "id": "p2",
+      "name": { "given": "Rosa", "family": "Stern", "maiden": "Lieb" },
+      "born": { "year": 1903, "place": "Warsaw, Poland" },
+      "died": { "year": 1988, "place": "Brooklyn, New York, USA" },
+      "photos": [{ "caption": "Wedding day", "year": 1926, "bw": true }],
+      "locations": [
+        { "year": 1903, "place": "Warsaw, Poland" },
+        { "year": 1923, "place": "Manhattan, New York" },
+        { "year": 1938, "place": "Brooklyn, New York" }
+      ],
+      "relations": { "parents": ["a3", "a4"], "spouses": ["p1"], "children": ["p3", "p4"] },
+      "stories": []
+    },
+    {
+      "id": "p20",
+      "name": { "given": "Giuseppe", "family": "Marchetti" },
+      "born": { "year": 1901, "place": "Trieste, Italy" },
+      "died": { "year": 1979, "place": "Boston, Massachusetts, USA" },
+      "photos": [{ "caption": "The crossing", "year": 1920, "bw": true }],
+      "locations": [
+        { "year": 1901, "place": "Trieste, Italy" },
+        { "year": 1920, "place": "Ellis Island, New York" },
+        { "year": 1925, "place": "North End, Boston" }
+      ],
+      "relations": { "parents": [], "spouses": ["p21"], "children": ["p5"] },
+      "stories": []
+    },
+    {
+      "id": "p21",
+      "name": { "given": "Ada", "family": "Marchetti", "maiden": "Rossi" },
+      "born": { "year": 1904, "place": "Trieste, Italy" },
+      "died": { "year": 1990, "place": "Boston, Massachusetts, USA" },
+      "photos": [],
+      "locations": [
+        { "year": 1904, "place": "Trieste, Italy" },
+        { "year": 1922, "place": "Boston, Massachusetts" }
+      ],
+      "relations": { "parents": [], "spouses": ["p20"], "children": ["p5"] },
+      "stories": [
+        {
+          "id": "s-p21-1",
+          "title": "The seamstress of the North End",
+          "body": "Ada could read a person's whole week in the hem of their coat. Her shop window faced the harbor, and she kept a jar of buttons from every wedding dress she ever mended.",
+          "author": "family lore"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": { "given": "Samuel", "family": "Stern" },
+      "born": { "year": 1926, "place": "Brooklyn, New York, USA" },
+      "died": { "year": 2004, "place": "New Rochelle, New York, USA" },
+      "photos": [{ "url": "photos/samuel-navy.jpg", "caption": "Samuel, US Navy", "year": 1945, "bw": true }],
+      "locations": [
+        { "year": 1926, "place": "Brooklyn, New York" },
+        { "year": 1944, "place": "USS Missouri, Pacific" },
+        { "year": 1952, "place": "New Rochelle, New York" }
+      ],
+      "relations": { "parents": ["p1", "p2"], "spouses": ["p5"], "children": ["p7", "p8"] },
+      "stories": [
+        {
+          "id": "s-p3-1",
+          "title": "Home by sea",
+          "body": "Samuel enlisted at eighteen and came home with a duffel bag, a Pacific tan, and a habit of folding everything into perfect squares that never left him.",
+          "author": "Maya"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "name": { "given": "Lucia", "family": "Stern", "maiden": "Marchetti" },
+      "born": { "year": 1929, "place": "Boston, Massachusetts, USA" },
+      "died": { "year": 2012, "place": "New Rochelle, New York, USA" },
+      "photos": [{ "url": "photos/lucia-1948.jpg", "caption": "Lucia", "year": 1948, "bw": true }],
+      "locations": [
+        { "year": 1929, "place": "Boston, Massachusetts" },
+        { "year": 1951, "place": "New York, New York" }
+      ],
+      "relations": { "parents": ["p20", "p21"], "spouses": ["p3"], "children": ["p7", "p8"] },
+      "stories": [
+        {
+          "id": "s-p5-1",
+          "title": "Two languages at the dinner table",
+          "body": "Lucia grew up switching between Italian and English mid-sentence, and never fully stopped. Her grandchildren learned to count in both before they knew which was which.",
+          "author": "Maya"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": { "given": "Miriam", "family": "Cohen", "maiden": "Stern" },
+      "born": { "year": 1931, "place": "Brooklyn, New York, USA" },
+      "died": { "year": 2018, "place": "Chicago, Illinois, USA" },
+      "photos": [],
+      "locations": [
+        { "year": 1931, "place": "Brooklyn, New York" },
+        { "year": 1955, "place": "Chicago, Illinois" }
+      ],
+      "relations": { "parents": ["p1", "p2"], "spouses": ["p6"], "children": ["p9"] },
+      "stories": []
+    },
+    {
+      "id": "p6",
+      "name": { "given": "Nathan", "family": "Cohen" },
+      "born": { "year": 1927, "place": "Chicago, Illinois, USA" },
+      "died": { "year": 2009, "place": "Chicago, Illinois, USA" },
+      "photos": [],
+      "locations": [{ "year": 1927, "place": "Chicago, Illinois" }],
+      "relations": { "parents": [], "spouses": ["p4"], "children": ["p9"] },
+      "stories": []
+    },
+    {
+      "id": "p1d",
+      "name": { "given": "Ruthann", "family": "Delgado", "maiden": "Adler" },
+      "born": { "year": 1930, "place": "Philadelphia, Pennsylvania, USA" },
+      "died": { "year": 2015, "place": "Denver, Colorado, USA" },
+      "photos": [],
+      "locations": [{ "year": 1930, "place": "Philadelphia, Pennsylvania" }],
+      "relations": { "parents": ["p1b", "p1c"], "spouses": ["p1e"], "children": ["p30"] },
+      "stories": []
+    },
+    {
+      "id": "p1e",
+      "name": { "given": "Frank", "family": "Delgado" },
+      "born": { "year": 1928, "place": "Denver, Colorado, USA" },
+      "died": { "year": 2008, "place": "Denver, Colorado, USA" },
+      "photos": [],
+      "locations": [{ "year": 1928, "place": "Denver, Colorado" }],
+      "relations": { "parents": [], "spouses": ["p1d"], "children": ["p30"] },
+      "stories": []
+    },
+    {
+      "id": "p7",
+      "name": { "given": "David", "family": "Stern" },
+      "born": { "year": 1955, "place": "New Rochelle, New York, USA" },
+      "photos": [{ "caption": "College radio DJ", "year": 1976 }],
+      "locations": [
+        { "year": 1955, "place": "New Rochelle, New York" },
+        { "year": 1980, "place": "Manhattan, New York" }
+      ],
+      "relations": { "parents": ["p3", "p5"], "spouses": ["p11"], "children": ["p10", "p12"] },
+      "stories": []
+    },
+    {
+      "id": "p11",
+      "name": { "given": "Sarah", "family": "Stern", "maiden": "Okafor" },
+      "born": { "year": 1958, "place": "Lagos, Nigeria" },
+      "photos": [{ "caption": "First winter in London", "year": 1977 }],
+      "locations": [
+        { "year": 1958, "place": "Lagos, Nigeria" },
+        { "year": 1976, "place": "London, England" },
+        { "year": 1982, "place": "New York, New York" }
+      ],
+      "relations": { "parents": [], "spouses": ["p7"], "children": ["p10", "p12"] },
+      "stories": [
+        {
+          "id": "s-p11-1",
+          "title": "Three cities before thirty",
+          "body": "Sarah studied medicine in Lagos, finished her training in London, and started her practice in New York. She said each city taught her a different way to listen to a heartbeat.",
+          "author": "Maya"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "name": { "given": "Elena", "family": "Ríos", "maiden": "Stern" },
+      "born": { "year": 1958, "place": "New Rochelle, New York, USA" },
+      "photos": [{ "url": "photos/elena-child.jpg", "caption": "Elena, age 7", "year": 1965, "bw": true }],
+      "locations": [
+        { "year": 1958, "place": "New Rochelle, New York" },
+        { "year": 1985, "place": "Miami, Florida" }
+      ],
+      "relations": { "parents": ["p3", "p5"], "spouses": ["p13"], "children": ["p14", "p17"] },
+      "stories": []
+    },
+    {
+      "id": "p13",
+      "name": { "given": "Carlos", "family": "Ríos" },
+      "born": { "year": 1956, "place": "San Juan, Puerto Rico" },
+      "photos": [],
+      "locations": [
+        { "year": 1956, "place": "San Juan, Puerto Rico" },
+        { "year": 1984, "place": "Miami, Florida" }
+      ],
+      "relations": { "parents": [], "spouses": ["p8"], "children": ["p14", "p17"] },
+      "stories": []
+    },
+    {
+      "id": "p9",
+      "name": { "given": "Ruth", "family": "Bauer", "maiden": "Cohen" },
+      "born": { "year": 1957, "place": "Chicago, Illinois, USA" },
+      "photos": [],
+      "locations": [{ "year": 1957, "place": "Chicago, Illinois" }],
+      "relations": { "parents": ["p4", "p6"], "spouses": ["p15"], "children": ["p16", "p18"] },
+      "stories": []
+    },
+    {
+      "id": "p15",
+      "name": { "given": "Thomas", "family": "Bauer" },
+      "born": { "year": 1955, "place": "Milwaukee, Wisconsin, USA" },
+      "photos": [],
+      "locations": [{ "year": 1955, "place": "Milwaukee, Wisconsin" }],
+      "relations": { "parents": [], "spouses": ["p9"], "children": ["p16", "p18"] },
+      "stories": []
+    },
+    {
+      "id": "p30",
+      "name": { "given": "Michael", "family": "Delgado" },
+      "born": { "year": 1959, "place": "Denver, Colorado, USA" },
+      "photos": [],
+      "locations": [{ "year": 1959, "place": "Denver, Colorado" }],
+      "relations": { "parents": ["p1d", "p1e"], "spouses": ["p31"], "children": ["p32", "p33"] },
+      "stories": []
+    },
+    {
+      "id": "p31",
+      "name": { "given": "Linda", "family": "Delgado", "maiden": "Park" },
+      "born": { "year": 1962, "place": "Seoul, South Korea" },
+      "photos": [],
+      "locations": [
+        { "year": 1962, "place": "Seoul, South Korea" },
+        { "year": 1981, "place": "Denver, Colorado" }
+      ],
+      "relations": { "parents": [], "spouses": ["p30"], "children": ["p32", "p33"] },
+      "stories": []
+    },
+    {
+      "id": "p10",
+      "name": { "given": "Maya", "family": "Stern" },
+      "born": { "year": 1988, "place": "New York, New York, USA" },
+      "photos": [{ "caption": "Graduation", "year": 2011 }],
+      "locations": [
+        { "year": 1988, "place": "New York, New York" },
+        { "year": 2010, "place": "Providence, Rhode Island" },
+        { "year": 2015, "place": "Brooklyn, New York" }
+      ],
+      "relations": { "parents": ["p7", "p11"], "spouses": ["p40"], "children": ["p50"] },
+      "stories": [
+        {
+          "id": "s-p10-1",
+          "title": "Why I started this",
+          "body": "I found a shoebox of photographs with no names on the back. This is my attempt to give them their names again — and to keep going until the box is empty.",
+          "author": "Maya"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "name": { "given": "Jonah", "family": "Stern" },
+      "born": { "year": 1991, "place": "New York, New York, USA" },
+      "photos": [],
+      "locations": [{ "year": 1991, "place": "New York, New York" }],
+      "relations": { "parents": ["p7", "p11"], "spouses": [], "children": [] },
+      "stories": []
+    },
+    {
+      "id": "p40",
+      "name": { "given": "Ben", "family": "Adeyemi" },
+      "born": { "year": 1986, "place": "Lagos, Nigeria" },
+      "photos": [],
+      "locations": [
+        { "year": 1986, "place": "Lagos, Nigeria" },
+        { "year": 2013, "place": "Brooklyn, New York" }
+      ],
+      "relations": { "parents": [], "spouses": ["p10"], "children": ["p50"] },
+      "stories": []
+    },
+    {
+      "id": "p14",
+      "name": { "given": "Sofia", "family": "Ríos" },
+      "born": { "year": 1990, "place": "Miami, Florida, USA" },
+      "photos": [],
+      "locations": [{ "year": 1990, "place": "Miami, Florida" }],
+      "relations": { "parents": ["p8", "p13"], "spouses": [], "children": [] },
+      "stories": []
+    },
+    {
+      "id": "p17",
+      "name": { "given": "Daniel", "family": "Ríos" },
+      "born": { "year": 1993, "place": "Miami, Florida, USA" },
+      "photos": [],
+      "locations": [{ "year": 1993, "place": "Miami, Florida" }],
+      "relations": { "parents": ["p8", "p13"], "spouses": [], "children": [] },
+      "stories": []
+    },
+    {
+      "id": "p16",
+      "name": { "given": "Aaron", "family": "Bauer" },
+      "born": { "year": 1989, "place": "Milwaukee, Wisconsin, USA" },
+      "photos": [],
+      "locations": [{ "year": 1989, "place": "Milwaukee, Wisconsin" }],
+      "relations": { "parents": ["p9", "p15"], "spouses": ["p41"], "children": ["p51"] },
+      "stories": []
+    },
+    {
+      "id": "p41",
+      "name": { "given": "Priya", "family": "Bauer", "maiden": "Nair" },
+      "born": { "year": 1990, "place": "Kochi, India" },
+      "photos": [],
+      "locations": [
+        { "year": 1990, "place": "Kochi, India" },
+        { "year": 2016, "place": "Madison, Wisconsin" }
+      ],
+      "relations": { "parents": [], "spouses": ["p16"], "children": ["p51"] },
+      "stories": []
+    },
+    {
+      "id": "p18",
+      "name": { "given": "Rachel", "family": "Bauer" },
+      "born": { "year": 1992, "place": "Milwaukee, Wisconsin, USA" },
+      "photos": [],
+      "locations": [{ "year": 1992, "place": "Milwaukee, Wisconsin" }],
+      "relations": { "parents": ["p9", "p15"], "spouses": [], "children": [] },
+      "stories": []
+    },
+    {
+      "id": "p32",
+      "name": { "given": "Emma", "family": "Delgado" },
+      "born": { "year": 1990, "place": "Denver, Colorado, USA" },
+      "photos": [],
+      "locations": [{ "year": 1990, "place": "Denver, Colorado" }],
+      "relations": { "parents": ["p30", "p31"], "spouses": [], "children": [] },
+      "stories": []
+    },
+    {
+      "id": "p33",
+      "name": { "given": "Noah", "family": "Delgado" },
+      "born": { "year": 1993, "place": "Denver, Colorado, USA" },
+      "photos": [],
+      "locations": [{ "year": 1993, "place": "Denver, Colorado" }],
+      "relations": { "parents": ["p30", "p31"], "spouses": [], "children": [] },
+      "stories": []
+    },
+    {
+      "id": "p50",
+      "name": { "given": "Ivy", "family": "Adeyemi-Stern" },
+      "born": { "year": 2016, "place": "Brooklyn, New York, USA" },
+      "photos": [],
+      "locations": [{ "year": 2016, "place": "Brooklyn, New York" }],
+      "relations": { "parents": ["p10", "p40"], "spouses": [], "children": [] },
+      "stories": []
+    },
+    {
+      "id": "p51",
+      "name": { "given": "Leo", "family": "Bauer" },
+      "born": { "year": 2019, "place": "Madison, Wisconsin, USA" },
+      "photos": [],
+      "locations": [{ "year": 2019, "place": "Madison, Wisconsin" }],
+      "relations": { "parents": ["p16", "p41"], "spouses": [], "children": [] },
+      "stories": []
+    }
+  ]
+}
